@@ -58,3 +58,28 @@ function breakAnimation(block: block, stage: number, receivers: players):
     set field 2 of {_packet} to {_stage}
     send {_receivers::*} packet {_packet} without calling event
 ```
+
+## **Creation of a packet for a fake gamemode/weather**
+
+We will use `play_server_game_state_change` for mc 1.16.x wich contains 2 fields but one of them is `class net.minecraft.server.v1_16_R3.PacketPlayOutGameStateChange$a`. Skript-Packet does not provide expression for this kind of field, you have to use the addon [Skript-Reflect](https://github.com/TPGamesNL/skript-reflect).
+```as
+import:
+    net.minecraft.server.v1_16_R3.PacketPlayOutGameStateChange$a
+
+effect change client side gamemode of %players% to %gamemode%:
+    trigger:
+        set {_packet} to new play_server_game_state_change packet
+        set field 1 of {_packet} to 0 if "%expression-2%" is "survival"
+        set field 1 of {_packet} to 1 if "%expression-2%" is "creative"
+        set field 1 of {_packet} to 2 if "%expression-2%" is "adventure"
+        set field 1 of {_packet} to 3 if "%expression-2%" is "spectator" 
+        set field 0 of {_packet} to new a(3) # reason
+        send packet {_packet} to expression-1 without calling event
+
+effect change client weather of %players% to level %number%:
+    trigger:
+        set {_packet} to new play_server_game_state_change packet
+        set field 0 of {_packet} to new a(7) # reason
+        set field 1 of {_packet} to expression-2
+        send packet {_packet} to expression-1 without calling event
+```
