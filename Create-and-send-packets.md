@@ -35,16 +35,16 @@ The field 1 is the NMS block position. NMS mean "net.minecraft.server" It's the 
 To get the NMS block position you can use 2 expression `NMS block[ ]position from %location%` or `NMS block[ ]position from %vector%`
 Skript-Packet include an auto-converter so you can use : 
 ```as
-set field 1 of {_packet} to nms block position from {_block}
+    set field 1 of {_packet} to nms block position from {_block}
 # OR
-set field 1 of {_packet} to location of {_block}
+    set field 1 of {_packet} to location of {_block}
 ```
 
 The field 2 is the stage, need an Integer
 ```as
-set field 2 of {_packet} to {_stage} as int
+    set field 2 of {_packet} to {_stage} as int
 # OR
-set field 2 of {_packet} to {_stage}
+    set field 2 of {_packet} to {_stage}
 ```
 
 Our 3 fields are set. You need to send the packet but you have the choice if you want to trigger the Skript event `on packet event play_server_block_break_animation` or not :
