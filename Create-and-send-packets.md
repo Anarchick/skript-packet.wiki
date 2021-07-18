@@ -1,4 +1,4 @@
-**Why would you like to create then send a packet ?**
+## **Why would you like to create then send a packet ?**
 
 Remember, packets are informations between server and client. Manipulating packet allow client/server side fake information.
 Some exemples : 
@@ -12,7 +12,7 @@ Some exemples :
 - Spawn a fake entity
 - Fake biome to force snowfall
 
-**Creation of a packet for a fake block break stage**
+## **Creation of a packet for a fake block break stage**
 
 First, to create our %packet% we need the %packettype% wich is `play_server_block_break_animation`. As you can see it's a packet from to server to the client.
 ```as
