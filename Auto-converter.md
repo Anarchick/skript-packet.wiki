@@ -9,7 +9,7 @@ Skript-Packet has an auto converter. This mean that even if a field need an nms 
 This is the list of Auto-Converters:
 | NMS FIELD CLASS | INPUT TYPE               | More informations |
 | :---            |:---                      |:---               |
-| BlockPosition   | %location/entity/vector% | 	
+| BlockPosition   | %location/entity/vector/block% | 	
 | ItemStack	  | %itemstack/slot%	     | 
 | Entity	  | %entity%	             | 
 | chunk	          | %chunk%	             | 
