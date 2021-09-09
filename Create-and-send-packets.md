@@ -32,12 +32,12 @@ The field 0 is an Integer wich represent the ID of the entity digging a block. A
 ```
 
 The field 1 is the NMS block position. NMS mean "net.minecraft.server" It's the vanilla code of Minecraft and change for every version + the code is obfuscated, that's why CraftBukkit and others are needed to make plugins.
-To get the NMS block position you can use 2 expression `NMS block[ ]position from %location%` or `NMS block[ ]position from %vector%`
+To get the NMS block position you can use the expression `NMS from %location%`
 Skript-Packet include an auto-converter so you can use : 
 ```as
-    set field 1 of {_packet} to nms block position from {_block}
+    set field 1 of {_packet} to nms from location of {_block}
 # OR
-    set field 1 of {_packet} to location of {_block}
+    set field 1 of {_packet} to {_block}
 ```
 
 The field 2 is the stage, need an Integer
@@ -54,7 +54,7 @@ function breakAnimation(block: block, stage: number, receivers: players):
     {_stage} is between 0 and 9
     set {_packet} to new play_server_block_break_animation packet
     set field 0 of {_packet} to random integer between 0 and 999999
-    set field 1 of {_packet} to location of {_block}
+    set field 1 of {_packet} to {_block}
     set field 2 of {_packet} to {_stage}
     send {_receivers::*} packet {_packet} without calling event
 ```
