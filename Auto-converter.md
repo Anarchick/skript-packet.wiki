@@ -12,14 +12,14 @@ This is the list of Auto-Converters:
 | BlockPosition   | %location/entity/vector/block% | 	
 | ItemStack	  | %itemstack/slot%	     | 
 | Entity	  | %entity%	             | 
-| chunk	          | %chunk%	             | 
-| Number	  | %number/biome/entity%    | Get the entity id / biome id
-| Number Array	  | %numbers%	             | 
+| Chunk	          | %chunk%	             | 
+| *Number	  | %number/biome/entity%    | Get the entity id / biome id
+| *Number Array	  | %numbers%	             | 
 | NBTTagCompound  | %string%	             | I recommand skBee to get NBT of blocks/entities
 | WorldServer	  | %world%	             | 
 | IBlockData	  | %itemtype/block%	     | IblockData is like Material
-| ArrayList	  | %objects%                | Convert everything to an arrayList if needed
-| Enum	          | %string%                 | Get the enum by is EXACT name
+| List	          | %objects%                | Convert everything to an arrayList if needed
+| *Enum	          | %string%                 | Get the enum by is EXACT name
 | BaseComponent	  | %string%                 | Not nms
 | DataWatcher	  | %datawatcher%            | 
 
