@@ -1,0 +1,25 @@
+Skript-Packet has an auto converter. This mean that even if a field need an nms object : Skript-Packet will try to convert a bukkit object to an nms object !
+
+```as
+    set field 1 of {_packet} to nms from location of {_block}
+# OR
+    set field 1 of {_packet} to {_block}
+```
+
+This is the list of Auto-Converters:
+| NMS FIELD CLASS | INPUT TYPE               | More informations |
+| :---            |:---                      |:---               |
+| BlockPosition   | %location/entity/vector% | 	
+| ItemStack	  | %itemstack/slot%	     | 
+| Entity	  | %entity%	             | 
+| chunk	          | %chunk%	             | 
+| Number	  | %number/biome/entity%    | Get the entity id / biome id
+| Number Array	  | %numbers%	             | 
+| NBTTagCompound  | %string%	             | I recommand skBee to get NBT of blocks/entities
+| WorldServer	  | %world%	             | 
+| IBlockData	  | %itemtype/block%	     | IblockData is like Material
+| ArrayList	  | %objects%                | Convert everything to an arrayList if needed
+| Enum	          | %string%                 | Get the enum by is EXACT name
+| BaseComponent	  | %string%                 | Not nms
+| DataWatcher	  | %datawatcher%            | 
+
