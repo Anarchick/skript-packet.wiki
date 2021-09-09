@@ -3,7 +3,7 @@ Skript-Packet has an auto converter. This mean that even if a field need an nms 
 ```as
     set field 1 of {_packet} to nms from location of {_block}
 # OR
-    set field 1 of {_packet} to {_block}
+    set field 1 of {_packet} to {_block} # = Auto-Converter
 ```
 
 This is the list of Auto-Converters:
