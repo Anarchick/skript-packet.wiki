@@ -19,7 +19,8 @@ This is the list of Auto-Converters:
 | WorldServer	  | %world%	             | 
 | IBlockData	  | %itemtype/block%	     | IblockData is like Material
 | List	          | %objects%                | Convert everything to an arrayList if needed
-| *Enum	          | %string%                 | Get the enum by is EXACT name
+| *Enum	          | %string%                 | Get the enum by his EXACT name
 | BaseComponent	  | %string%                 | Not nms
+| IChatBaseComponent| %string%               |
 | DataWatcher	  | %datawatcher%            | 
 
