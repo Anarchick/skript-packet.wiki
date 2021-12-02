@@ -22,5 +22,5 @@ This is the list of Auto-Converters:
 | *Enum	          | %string%                 | Get the enum by his EXACT name
 | BaseComponent	  | %string%                 | Not nms
 | IChatBaseComponent| %string%               |
-| DataWatcher	  | %datawatcher%            | 
+| DataWatcher	  | %datawatcher%            | Auto-convert ProtocolLib DataWatcher to NMS DataWatcher
 
