@@ -71,10 +71,11 @@ import:
 effect change client side gamemode of %players% to %gamemode%:
     trigger:
         set {_packet} to new play_server_game_state_change packet
-        set field 1 of {_packet} to 0 if "%expression-2%" is "survival"
-        set field 1 of {_packet} to 1 if "%expression-2%" is "creative"
-        set field 1 of {_packet} to 2 if "%expression-2%" is "adventure"
-        set field 1 of {_packet} to 3 if "%expression-2%" is "spectator" 
+        set {_gm} to "%expression-2%"
+        set field 1 of {_packet} to 0 if {_gm} is "survival"
+        set field 1 of {_packet} to 1 if {_gm} is "creative"
+        set field 1 of {_packet} to 2 if {_gm} is "adventure"
+        set field 1 of {_packet} to 3 if {_gm} is "spectator" 
         set field 0 of {_packet} to new a(3) # reason
         send packet {_packet} to expression-1 without calling event
 
