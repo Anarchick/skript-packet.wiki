@@ -5,7 +5,8 @@ NMS (of|from) %location/block/itemtype/itemstack/material/biome/entity/world/dat
 | :---            |:---                     |:---               |
 | %location%      | BlockPosition           |                   | 
 | %block%         | IBlockData              |                   |  
-| %itemtype%      | IBlockData              | Only if it's a block,  air otherwise | 
+| %itemtype%      | IBlockData              | Only if it's a block,
+  air otherwise | 
 | %itemstack%     | ItemStack               |                   | 
 | %material%      | ItemStack               |                   |  
 | %slot%          | ItemStack               |                   |  
