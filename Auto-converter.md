@@ -6,7 +6,7 @@ Skript-Packet has an auto converter. This mean that even if a field need an nms 
     set field 1 of {_packet} to {_block} # Auto-Converter
 ```
 
-This is the list of Auto-Converters:
+This is the list of Auto-Converters between packet field and input value:
 | NMS FIELD CLASS | INPUT TYPE               | More informations |
 | :---            |:---                      |:---               |
 | BlockPosition   | %location/entity/vector/block% | 	
