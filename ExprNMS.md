@@ -1,0 +1,18 @@
+:
+
+NMS (of|from) %location/block/itemtype/itemstack/material/biome/entity/world/datawatcher/vector%:
+| INPUT BUKKIT    | OUTPUT NMS              | More informations |
+| :---            |:---                     |:---               |
+| %location%      | BlockPosition           |                   | 
+| %block%         | IBlockData              |                   |  
+| %itemtype%      | ddfd                    |                   | 
+| %itemstack%     | ItemStack               |                   | 
+| %material%      | ItemStack               |                   |  
+| %slot%          | ItemStack               |                   |  
+| %biome%         | Integer                 |                   |  
+| %entity%        | Entity                  |                   |  
+| %world%         | WorldServer             |                   |  
+| %datawatcher%   | ddfd                    |                   |  
+| %vector%        | Vec3D                   |                   |  	
+
+(convert|wrap) [from NMS] %object%
