@@ -12,6 +12,7 @@ This is the list of Auto-Converters:
 | BlockPosition   | %location/entity/vector/block% | 	
 | ItemStack	  | %itemstack/slot/material%| 
 | Entity	  | %entity%	             | 
+| Boolean	  | %boolean%	             | 
 | *Number	  | %number/biome/entity%    | Get the entity id / biome id
 | *Number Array	  | %numbers%	             | 
 | NBTTagCompound  | %string%	             | I recommand skBee to get NBT of blocks/entities
