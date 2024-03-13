@@ -10,7 +10,7 @@ This is the list of Auto-Converters:
 | NMS FIELD CLASS | INPUT TYPE               | More informations |
 | :---            |:---                      |:---               |
 | BlockPosition   | %location/entity/vector/block% | 	
-| ItemStack	  | %itemstack/slot%	     | 
+| ItemStack	  | %itemstack/slot/material%| 
 | Entity	  | %entity%	             | 
 | *Number	  | %number/biome/entity%    | Get the entity id / biome id
 | *Number Array	  | %numbers%	             | 
