@@ -10,12 +10,12 @@ This is the list of Auto-Converters:
 | NMS FIELD CLASS | INPUT TYPE               | More informations |
 | :---            |:---                      |:---               |
 | BlockPosition   | %location/entity/vector/block% | 	
-| ItemStack	  | %itemstack/itemType/slot/material%| 
+| ItemStack	  | %itemstack/itemtype/slot/material%| 
 | Entity	  | %entity%	             | 
 | Boolean	  | %boolean%	             | 
 | *Number	  | %number/biome/entity%    | Get the entity id / biome id
 | *Number Array	  | %numbers%	             | 
-| UUID	          | %String/entity%	     | 
+| UUID	          | %string/entity%	     | 
 | NBTTagCompound  | %string%	             | I recommand skBee to get NBT of blocks/entities
 | WorldServer	  | %world%	             | 
 | IBlockData	  | %itemtype/block%	     | IblockData is like Material
