@@ -15,6 +15,7 @@ This is the list of Auto-Converters:
 | Boolean	  | %boolean%	             | 
 | *Number	  | %number/biome/entity%    | Get the entity id / biome id
 | *Number Array	  | %numbers%	             | 
+| UUID	          | %String/entity%	     | 
 | NBTTagCompound  | %string%	             | I recommand skBee to get NBT of blocks/entities
 | WorldServer	  | %world%	             | 
 | IBlockData	  | %itemtype/block%	     | IblockData is like Material
