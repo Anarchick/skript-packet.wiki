@@ -1,6 +1,6 @@
 :
 
-NMS (of|from) %location/block/itemtype/itemstack/material/biome/entity/world/datawatcher/vector%:
+NMS (of|from) %location/block/blockdata/itemtype/itemstack/material/slot/biome/entity/world/datawatcher/vector/string%:
 | INPUT BUKKIT    | OUTPUT NMS              | More informations |
 | :---            |:---                     |:---               |
 | %location%      | BlockPosition           |                   | 
@@ -13,8 +13,11 @@ NMS (of|from) %location/block/itemtype/itemstack/material/biome/entity/world/dat
 | %biome%         | Integer                 |                   |  
 | %entity%        | Entity                  |                   |  
 | %world%         | WorldServer             |                   |  
-| %datawatcher%   | ddfd                    |                   |  
+| %datawatcher%   | TODO                    |                   |  
 | %vector%        | Vec3D                   |                   |
-| %string%        | IChatBaseComponent      |                   | 	
+| %string%        | extends IChatBaseComponent |                   | 	
 
 (convert|wrap) [from NMS] %object%
+| INPUT NMS       | OUTPUT BUKKIT           | More informations |
+| :---            |:---                     |:---               |
+|                 |                         |                   |
