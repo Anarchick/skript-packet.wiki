@@ -1,6 +1,6 @@
 Get the NMS (net.minecraft.server) from a convertible object or invert
 
-NMS (of|from) %location/block/blockdata/itemtype/itemstack/material/slot/biome/entity/world/datawatcher/vector/string%:
+`NMS (of|from) %location/block/blockdata/itemtype/itemstack/material/slot/biome/entity/world/datawatcher/vector/string%`
 | INPUT BUKKIT    | OUTPUT NMS              | More informations |
 | :---            |:---                     |:---               |
 | %location%      | BlockPosition           |                   | 
@@ -17,7 +17,7 @@ NMS (of|from) %location/block/blockdata/itemtype/itemstack/material/slot/biome/e
 | %vector%        | Vec3D                   |                   |
 | %string%        | extends IChatBaseComponent |                | 	
 
-(convert|wrap) [from NMS] %object%
+`(convert|wrap) [from NMS] %object%`
 | INPUT NMS       | OUTPUT BUKKIT           | More informations |
 | :---            |:---                     |:---               |
 | BlockPosition   | Location                |                   |
