@@ -28,4 +28,5 @@ NMS (of|from) %location/block/blockdata/itemtype/itemstack/material/slot/biome/e
 | WorldServer     | World                   |                   |
 | Vec3D           | Vector                  |                   |
 | Chunk           | Chunk                   | Not possible with mc 1.20+ |
-| TODO           | String                  |                   |
+| TODO            | String                  |                   |
+| *IntList        | Integers                |*Not NMS           |
