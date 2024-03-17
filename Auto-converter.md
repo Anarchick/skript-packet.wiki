@@ -24,4 +24,6 @@ This is the list of Auto-Converters between packet field and input value:
 | BaseComponent	  | %string%                 | Not nms
 | IChatBaseComponent| %string%               |
 | DataWatcher	  | %datawatcher%            | Auto-convert ProtocolLib DataWatcher to NMS DataWatcher
+| MinecraftKey    | %string%                 |
+| *Paper Component| %string%                 | Use the [MiniMessage format](https://docs.advntr.dev/minimessage/format.html#minimessage-format) 
 
