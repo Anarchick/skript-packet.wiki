@@ -15,11 +15,11 @@ This is the list of Auto-Converters between packet field and input value (prefix
 | *Boolean	  | %boolean%	             | 
 | *Number	  | %number/biome/entity%    | Get the entity id / biome id
 | *Number Array	  | %numbers%	             | 
-| UUID	          | %string/entity%	     | 
+| *UUID	          | %string/entity%	     | 
 | NBTTagCompound  | %string%	             | I recommand skBee to get NBT of blocks/entities
 | WorldServer	  | %world%	             | 
 | IBlockData	  | %itemtype/block%	     | IblockData is like Material
-| *List	          | %objects%                | Convert everything to an arrayList if needed
+| *List	          | %objects%                | Convert everything to an ArrayList if needed
 | *Enum	          | %string%                 | Get the enum by his EXACT name
 | *BaseComponent  | %string%                 | 
 | IChatBaseComponent| %string%               |
@@ -27,4 +27,5 @@ This is the list of Auto-Converters between packet field and input value (prefix
 | MinecraftKey    | %string%                 |
 | *Paper Component| %string%                 | Use the [MiniMessage format](https://docs.advntr.dev/minimessage/format.html#minimessage-format)
 | *Optional       | %object%                 | 
+| *Set            | %objects%                | Convert everything to a Set if needed
 
