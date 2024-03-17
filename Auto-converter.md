@@ -21,9 +21,10 @@ This is the list of Auto-Converters between packet field and input value:
 | IBlockData	  | %itemtype/block%	     | IblockData is like Material
 | List	          | %objects%                | Convert everything to an arrayList if needed
 | *Enum	          | %string%                 | Get the enum by his EXACT name
-| BaseComponent	  | %string%                 | Not nms
+| BaseComponent	  | %string%                 | Not NMS
 | IChatBaseComponent| %string%               |
 | DataWatcher	  | %datawatcher%            | Auto-convert ProtocolLib DataWatcher to NMS DataWatcher
 | MinecraftKey    | %string%                 |
-| *Paper Component| %string%                 | Use the [MiniMessage format](https://docs.advntr.dev/minimessage/format.html#minimessage-format) 
+| *Paper Component| %string%                 | Use the [MiniMessage format](https://docs.advntr.dev/minimessage/format.html#minimessage-format)
+| *Optional       | %object%                 | Not NMS
 
