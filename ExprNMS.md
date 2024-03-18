@@ -8,7 +8,8 @@ Get the NMS (net.minecraft.server) from a convertible object or invert
 | %block data%    | IBlockData              |                   | 
 | %itemtype%      | IBlockData              | Only if it's a block, air otherwise | 
 | %itemstack%     | ItemStack               |                   | 
-| %material%      | ItemStack               |                   |  
+| %material%      | ItemStack               |                   | 
+| *Material       | ItemStack               | Bukkit Mateterial see ExprBukkitMaterial | 
 | %slot%          | ItemStack               |                   |  
 | %biome%         | Integer                 |                   |  
 | %entity%        | Entity                  |                   |  
@@ -20,14 +21,14 @@ Get the NMS (net.minecraft.server) from a convertible object or invert
 `(convert|wrap) [from NMS] %object%`
 | INPUT NMS       | OUTPUT BUKKIT           | More informations |
 | :---            |:---                     |:---               |
-| BlockPosition   | Location                |                   |
-| Block           | Material                |                   |
-| IBlockData      | extends BlockData       |                   |
-| ItemStack       | ItemStack               |                   |
-| Entity          | extends Entity          |                   |
-| WorldServer     | World                   |                   |
-| Vec3D           | Vector                  |                   |
-| Chunk           | Chunk                   | Not possible with mc 1.20+ |
-| TODO            | String                  |                   |
-| *IntList        | Skript Integers         | *Not NMS          |
-| *Vector3F       | Vector                  | *Not NMS          |
+| BlockPosition   | %location%              |                   |
+| Block           | %blockdata%             | No location !     |
+| IBlockData      | %blockdata%             |                   |
+| ItemStack       | %itemstack%             |                   |
+| Entity          | %entity%                |                   |
+| WorldServer     | %world%                 |                   |
+| Vec3D           | %vector%                |                   |
+| *Vector3F       | %vector%                | *Not NMS          |
+| Chunk           | %chunk%                 | Not possible with mc 1.20+ |
+| TODO            | %string%                |                   |
+| *IntList        | %numbers%               | *Not NMS          |
