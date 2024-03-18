@@ -10,7 +10,7 @@ This is the list of Auto-Converters between packet field and input value (prefix
 | NMS FIELD CLASS | INPUT TYPE               | More informations |
 | :---            |:---                      |:---               |
 | BlockPosition   | %location/entity/vector/block% | 	
-| ItemStack	  | %itemstack/itemtype/slot/block/bockdata% + Material| 
+| ItemStack	  | %itemstack/itemtype/slot/block/bockdata% + *Material| Bukkit Mateterial see ExprBukkitMaterial
 | Entity	  | %entity%	             | 
 | *Boolean	  | %boolean%	             | 
 | *Number	  | %number/biome/entity%    | Get the entity id / biome id
