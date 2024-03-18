@@ -1,4 +1,4 @@
-Skript-Packet has an auto converter. This mean that even if a field need an nms object : Skript-Packet will try to convert a bukkit object to an nms object !
+Skript-Packet has an auto converter. This mean that even if a field need an nms object : Skript-Packet will try to convert a Bukkit object to an nms object !
 
 ```as
     set field 1 of {_packet} to nms from location of {_block}
@@ -24,7 +24,7 @@ This is the list of Auto-Converters between packet field and input value (prefix
 | *BaseComponent  | %string%                 | 
 | IChatBaseComponent| %string%               |
 | DataWatcher	  | %datawatcher%            | Auto-convert ProtocolLib DataWatcher to NMS DataWatcher
-| MinecraftKey    | %string%                 |
+| MinecraftKey    | instance of Keyed        |
 | *Paper Component| %string%                 | Use the [MiniMessage format](https://docs.advntr.dev/minimessage/format.html#minimessage-format)
 | *Optional       | %object%                 | 
 | *Set            | %objects%                | Convert everything to a Set if needed
