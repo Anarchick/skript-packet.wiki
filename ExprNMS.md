@@ -13,8 +13,7 @@ Get the NMS (net.minecraft.server) from a convertible object or invert
 | %slot%          | ItemStack               |                   |  
 | %biome%         | Integer                 |                   |  
 | %entity%        | Entity                  |                   |  
-| %world%         | WorldServer             |                   |  
-| %datawatcher%   | TODO                    |                   |  
+| %world%         | WorldServer             |                   |   
 | %vector%        | Vec3D                   |                   |
 | %string%        | extends IChatBaseComponent |                | 	
 
