@@ -28,4 +28,5 @@ This is the list of Auto-Converters between packet field and input value (prefix
 | *Paper Component| %string%                 | Use the [MiniMessage format](https://docs.advntr.dev/minimessage/format.html#minimessage-format)
 | *Optional       | %object%                 | 
 | *Set            | %objects%                | Convert everything to a Set if needed
+| EntityTypes     | %entitytype/entity/string/% | [%entitytype% Skript issue](https://github.com/SkriptLang/Skript/issues/6541)
 
