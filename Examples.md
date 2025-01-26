@@ -1,6 +1,31 @@
 I play on latest version of MC so I only made examples for 1.16.X or 1.17.X . This does not mean that it can't works with other versions of MC, try by yourself ;) 
 
 <details>
+  <summary>Works in 1.21.4</summary>
+```applescript
+import:
+    net.minecraft.network.protocol.game.ClientboundGameEventPacket
+
+effect change client side gamemode of %players% to %gamemode%:
+    trigger:
+        set {_packet} to new play_server_game_state_change packet
+        set field 1 of {_packet} to 0 if expression-2 is survival
+        set field 1 of {_packet} to 1 if expression-2 is creative
+        set field 1 of {_packet} to 2 if expression-2 is adventure
+        set field 1 of {_packet} to 3 if expression-2 is spectator
+        set field 0 of {_packet} to ClientboundGameEventPacket.CHANGE_GAME_MODE # reason/type
+        send packet {_packet} to expression-1 without calling event
+
+# You can adapt the code by changing CHANGE_GAME_MODE to :
+# NO_RESPAWN_BLOCK, RAIN_STARTED, RAIN_STOPPED, GAME_MODE_CHANGED, GAME_WON, DEMO_MESSAGE_SHOWN, PROJECTILE_HIT_PLAYER, RAIN_GRADIENT_CHANGED,
+# THUNDER_GRADIENT_CHANGED, PUFFERFISH_STING, ELDER_GUARDIAN_EFFECT, IMMEDIATE_RESPAWN, LIMITED_CRAFTING_TOGGLED, INITIAL_CHUNKS_COMING
+#
+# Note : The field 1 can be a float
+
+```
+</details>
+
+<details>
   <summary>Works with 1.16.X and 1.17.X</summary>
 
 ```applescript
