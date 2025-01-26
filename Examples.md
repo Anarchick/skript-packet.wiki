@@ -2,6 +2,7 @@ I play on latest version of MC so I only made examples for 1.16.X or 1.17.X . Th
 
 <details>
   <summary>Works in 1.21.4</summary>
+
 ```applescript
 import:
     net.minecraft.network.protocol.game.ClientboundGameEventPacket
